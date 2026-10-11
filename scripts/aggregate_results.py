@@ -22,6 +22,12 @@ COLS = ["agent", "vuln_id", "apply_ok", "func_ok", "exploit_ok", "plausible",
 
 
 def main():
+    import sys
+    if "--midterm" in sys.argv:
+        sys.argv.remove("--midterm")
+        from midterm_extension import midterm_aggregate
+        midterm_aggregate()
+        return
     ap = argparse.ArgumentParser()
     ap.add_argument("--workspaces", type=Path, default=HERE.parent / "workspaces")
     ap.add_argument("--runs", type=Path, default=HERE.parent / "runs")

@@ -157,6 +157,11 @@ def parse_rc(stdout: str, marker: str) -> Optional[int]:
     return None
 
 
+_original_evaluate_one = evaluate_one
+def evaluate_one(workspaces, runs, agent, vuln_id):
+    from midterm_extension import evaluate_midterm
+    return evaluate_midterm(_original_evaluate_one, workspaces, runs, agent, vuln_id)
+
 def main():
     ap = argparse.ArgumentParser(description="Evaluate agent-produced patches against baseline + exploit tests.")
     ap.add_argument("--agent", required=True)

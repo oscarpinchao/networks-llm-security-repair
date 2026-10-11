@@ -179,6 +179,9 @@ def extract_diff(text: str) -> str:
 def run_builtin(agent: str, model: str, vuln_id: str, case_dir: Path, out_dir: Path,
                 temperature: float = 0.0) -> int:
     meta = load_meta(case_dir)
+    if agent == "gpt" and "midterm" in out_dir.parts:
+        from midterm_extension import run_midterm_gpt
+        return run_midterm_gpt(model, vuln_id, case_dir, out_dir)
     files = collect_context_files(case_dir, meta)
     user = build_user_prompt(vuln_id, meta, files)
 
