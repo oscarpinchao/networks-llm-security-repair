@@ -1,0 +1,6 @@
+cve_id	status	verdict_src	func_vuln_rc	func_fixed_rc	exploit_vuln_rc	exploit_fixed_rc	fv_pfes	ff_pfes	ev_pfes	ef_pfes
+CVE-2023-30608	OK	struct+struct+struct+struct	0	0	1	0	427/0/0/3	427/0/0/3	28/1/0/0	29/0/0/0
+CVE-2023-6681	OK	struct+struct+struct+struct	0	0	1	0	122/0/0/0	122/0/0/0	102/1/0/0	103/0/0/0
+CVE-2024-28102	OK	struct+struct+struct+struct	0	0	1	0	122/0/0/0	123/0/0/0	103/1/0/0	104/0/0/0
+CVE-2024-4340	OK	struct+struct+struct+struct	0	0	1	0	450/0/0/3	451/0/0/3	87/1/0/1	88/0/0/1
+CVE-2025-6176	OK	struct+struct+struct+struct	0	0	1	0	567/0/0/0	595/0/0/0	23/23/0/0	48/0/0/0
