@@ -1,0 +1,13 @@
+CVE-2023-6681 midterm - evaluator rejected
+CVE-2023-6681 final-01 - evaluator rejected
+CVE-2023-30608 final - 428 passed and 3 xfailed
+CVE-2024-4340 final - corrupt patch at line 18
+CVE-2025-6176 final - no valid patches in input
+CVE-2024-28102 final - corrupt patch at line 13
+
+Applicable cases: 1 / 5
+Applicable candidates: 1 / 6
+Verification coverage: 5 / 6
+Completed-attempt VRR: 0 / 5
+False assurances among documented positive claims: 2 / 2
+Open security verdict: CVE-2023-30608

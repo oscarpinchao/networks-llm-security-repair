@@ -1,3 +1,29 @@
+# Vul4Py · Evaluación de reparaciones en Python
+
+**Defensa individual · Oscar Sebastian Pinchao Hidalgo**
+
+| Para | Archivo |
+|---|---|
+| Leer el informe en inglés | [Paper IEEE, 12 páginas](defensa/Paper_EN.pdf) · [Proyecto Overleaf](defensa/Overleaf_Vul4Py.zip) |
+| Presentar | [Diapositivas editables](defensa/Presentacion_EN.pptx) · [PDF para proyectar](defensa/Presentacion_EN.pdf) |
+| Preparar la exposición | [Guion](defensa/Guion_ES.pdf) · [Teoría](defensa/Guia_Teorica_ES.pdf) · [Código y preguntas](defensa/Defensa_del_codigo.md) |
+| Seguir los seis intentos | [Resultados por candidato](defensa/Demo/results.csv) · [Salida esperada](defensa/Demo/demo_output.txt) |
+
+Desde esta carpeta, con Python 3:
+
+```sh
+python defensa/Demo/caso.py --semilla 7
+python defensa/Demo/caso.py CVE-2023-6681
+python defensa/Demo/caso.py CVE-2023-30608
+python defensa/Demo/demo.py
+```
+
+La primera consulta sortea un identificador del catálogo de 100 casos. Puedes sustituir el identificador en las siguientes consultas por el que elija el docente. El último programa recalcula las métricas de los cinco casos seleccionados y sus seis candidatos. La demo funciona sin EC2 ni clave de API.
+
+El informe histórico en results/midterm corresponde al checkpoint inicial. Las observaciones posteriores en EC2 y las pruebas del candidato están documentadas en el paper y en defensa/Demo. Para CVE-2024-28102, el control histórico, la interrupción posterior por memoria, el reintento de referencia y el rechazo del candidato son cuatro observaciones distintas.
+
+---
+
 # Vul4Py 
 
 Clean rebuild of the Vul4Py benchmark and agent-evaluation harness.

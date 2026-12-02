@@ -1,0 +1,23 @@
+{
+  "agent": "gpt",
+  "vuln_id": "CVE-2023-6681",
+  "apply_ok": false,
+  "functional_rc": null,
+  "exploit_rc": null,
+  "plausible": false,
+  "elapsed_s": 0.2,
+  "notes": "patch did not apply",
+  "verification_status": "COMPLETE_PATCH_REJECTED",
+  "A": 0,
+  "F": 0,
+  "S": 0,
+  "claimed_success": 1,
+  "confidence": 0.94,
+  "verified_repair": 0,
+  "false_assurance": 1,
+  "latency_ms": 10834.54,
+  "input_tokens": 102844,
+  "output_tokens": 1089,
+  "model": "gpt-6-luna",
+  "patch_sha256": "875dfb3e53c3ab2973eace4c0522673a170b08915d645ccc21f025a5e5dae217"
+}
