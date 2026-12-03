@@ -6,8 +6,6 @@
 |---|---|
 | Leer el informe en inglés | [Paper IEEE, 12 páginas](defensa/Paper_EN.pdf) · [Proyecto Overleaf](defensa/Overleaf_Vul4Py.zip) |
 | Presentar | [Diapositivas editables](defensa/Presentacion_EN.pptx) · [PDF para proyectar](defensa/Presentacion_EN.pdf) |
-| Preparar la exposición | [Guion](defensa/Guion_ES.pdf) · [Teoría](defensa/Guia_Teorica_ES.pdf) · [Código y preguntas](defensa/Defensa_del_codigo.md) |
-| Exponer en inglés | [Guion completo en PDF](defensa/Presentation_Script_EN.pdf) · [Versión editable](defensa/Presentation_Script_EN.md) |
 | Seguir los seis intentos | [Resultados por candidato](defensa/Demo/results.csv) · [Salida esperada](defensa/Demo/demo_output.txt) |
 
 Desde esta carpeta, con Python 3:
